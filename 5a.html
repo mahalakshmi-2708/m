@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Factorial and Fibonacci</title>
+</head>
+<body>
+
+<h2>Factorial and Fibonacci</h2>
+<button onclick="calculate()">Click Here</button>
+
+<script>
+function calculate() {
+
+    var choice = prompt(
+        "Enter your choice:\n1. factorial\n2. fibonacci"
+    ).toLowerCase();
+
+    // -------- FACTORIAL --------
+    if (choice === "factorial") {
+        var n = parseInt(prompt("Enter a number:"));
+        var fact = 1;
+
+        for (var i = 1; i <= n; i++) {
+            fact = fact * i;
+        }
+
+        document.write("Factorial of " + n + " is: " + fact);
+    }
+
+    // -------- FIBONACCI --------
+    else if (choice === "fibonacci") {
+        var limit = parseInt(prompt("Enter number of terms:"));
+        var a = 0, b = 1, c;
+
+        document.write("Fibonacci Series:<br>");
+
+        for (var i = 1; i <= limit; i++) {
+            document.write(a + "<br>");
+            c = a + b;
+            a = b;
+            b = c;
+        }
+    }
+
+    else {
+        alert("Invalid choice");
+    }
+}
+</script>
+
+</body>
+</html>

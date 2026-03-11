@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS Demo</title>
+</head>
+<body>
+
+<h2>JavaScript Predefined Objects Demo</h2>
+<button onclick="showOutput()">Click Me</button>
+
+<script>
+    // String Object
+    var name = "JavaScript";
+    document.write("Original String: " + name + "<br>");
+    document.write("Length: " + name.length + "<br>");
+    document.write("Upper Case: " + name.toUpperCase() + "<br>");
+    document.write("Lower Case: " + name.toLowerCase() + "<br><br>");
+
+    // Math Object
+    document.write("Square Root of 25: " + Math.sqrt(25) + "<br>");
+    document.write("Maximum of (10,20,30): " + Math.max(10,20,30) + "<br>");
+    document.write("Minimum of (10,20,30): " + Math.min(10,20,30) + "<br><br>");
+
+    function showOutput() {
+        // Window Object
+        window.alert("This is an alert using Window object");
+
+        // Date Object
+       document.alert("This text is written using window object");
+    }
+</script>
+
+</body>
+</html>
